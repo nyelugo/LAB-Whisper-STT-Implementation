@@ -43,6 +43,7 @@ Or double-click `run_whisper_transcription.command` (macOS) / `run_whisper_trans
 | File | |
 |---|---|
 | `whisper_transcription.py` | **Main deliverable.** All 8 lab steps, self-contained, heavily commented. |
+| `stt.ipynb` | Executed notebook walking through all 8 steps interactively. |
 | `requirements.txt` | Python dependencies. |
 | `.env.example` | Template for your API key. Copy to `.env`. |
 | `run_whisper_transcription.command` / `.bat` | Double-click launchers (macOS / Windows). |
@@ -59,6 +60,9 @@ Or double-click `run_whisper_transcription.command` (macOS) / `run_whisper_trans
 | `meeting_transcript.txt` | text | Human-readable, `[HH:MM:SS] line` per segment (Step 8). |
 | `meeting_transcript.srt` | SubRip | Subtitles for video players (Step 8). |
 | `meeting_transcript.json` | JSON | Time-corrected segments for programmatic use (Step 8). |
+| `screenshot_full_run.png` | PNG | Screenshot of a full successful pipeline run. |
+| `screenshot_prompt_comparison.png` | PNG | Screenshot of the prompted vs. unprompted comparison. |
+| `screenshot_chunked_timestamps.png` | PNG | Screenshot of chunked transcription + offset timestamps (SRT). |
 | `chunks/` | mp3 | Intermediate audio chunks (git-ignored; regenerated each run). |
 
 ## How it works (the 8 steps)
