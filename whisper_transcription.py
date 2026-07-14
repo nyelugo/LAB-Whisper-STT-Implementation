@@ -102,7 +102,10 @@ def get_client() -> OpenAI:
     We fail early and loudly if the key is missing, because every later step
     needs it — better to stop here with a clear message than 3 API calls in.
     """
-    load_dotenv(ROOT / ".env")
+    # override=True so the .env file WINS over any stale OPENAI_API_KEY already
+    # exported in your shell. Without it, an old shell value silently beats the
+    # file and you get baffling 401s while staring at a correct-looking .env.
+    load_dotenv(ROOT / ".env", override=True)
     key = os.getenv("OPENAI_API_KEY")
     if not key or key.startswith("sk-your-key"):
         print("ERROR: no usable OPENAI_API_KEY found.")
