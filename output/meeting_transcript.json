@@ -1,0 +1,24 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "Good morning everyone. Thanks for joining the Q3 Roadmap Sync. Priya, can you walk us"
+    },
+    {
+      "start": 5.4,
+      "end": 9.0,
+      "text": "through the KPIs? Sure. Sign-ups are up 12%"
+    },
+    {
+      "start": 9.0,
+      "end": 18.0,
+      "text": "Great! Our next milestone is the Whisper API integration for meeting transcription. Let's align with stakeholders before Friday."
+    },
+    {
+      "start": 18.0,
+      "end": 20.0,
+      "text": "Thanks all."
+    }
+  ]
+}

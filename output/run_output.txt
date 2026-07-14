@@ -1,0 +1,32 @@
+No audio found in audio/ — generating a sample so you can see it work.
+Generating a test meeting clip with the macOS `say` voice...
+  wrote /Users/nnanyelugoahukannah/Learning/Ironhack/LAB-Whisper-STT-Implementation/audio/sample_meeting.mp3  (74 KB)
+
+[Step 2] Audio properties
+  duration : 18.9 s
+  channels : 1   frame rate: 22050 Hz
+  size     : 0.08 MB   (Whisper limit is 25 MB)
+
+[Step 3] Basic transcription
+  detected language: english
+  text: Good morning, everyone. Thanks for joining the Q3 Roadmaps Inc. Priya, can you walk us through the KPIs? Sure. Sign-ups are up 12% and churn is down. Great. Our next milestone is the Whisper API integ...
+
+[Steps 4-5] Prompted vs. unprompted
+  transcribing WITHOUT prompt (unguided)...
+  transcribing WITH prompt (guided)...
+  identical output? False
+
+[Step 6] Chunking into 10-minute pieces
+  chunk 000: 18.9s  (offset 0.0s)
+  created 1 chunk(s)
+
+[Step 7] Transcribing chunks with corrected timestamps
+  transcribing chunk 000 (offset 0.0s)...
+  combined 5 segment(s) across 1 chunk(s)
+
+[Step 8] Exporting transcripts
+  wrote output/meeting_transcript.txt
+  wrote output/meeting_transcript.srt
+  wrote output/meeting_transcript.json
+
+Done. See the output/ folder for all results.

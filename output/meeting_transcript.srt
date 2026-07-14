@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,400
+Good morning everyone. Thanks for joining the Q3 Roadmap Sync. Priya, can you walk us
+
+2
+00:00:05,400 --> 00:00:09,000
+through the KPIs? Sure. Sign-ups are up 12%
+
+3
+00:00:09,000 --> 00:00:18,000
+Great! Our next milestone is the Whisper API integration for meeting transcription. Let's align with stakeholders before Friday.
+
+4
+00:00:18,000 --> 00:00:20,000
+Thanks all.

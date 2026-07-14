@@ -1,0 +1,25 @@
+Using audio: sample_meeting.mp3
+
+[Step 2] Audio properties
+  duration : 18.9 s
+  channels : 1   frame rate: 22050 Hz
+  size     : 0.08 MB   (Whisper limit is 25 MB)
+
+[Step 6] Chunking into 0.15-minute pieces
+  chunk 000: 9.0s  (offset 0.0s)
+  chunk 001: 9.0s  (offset 9.0s)
+  chunk 002: 0.9s  (offset 18.0s)
+  created 3 chunk(s)
+
+[Step 7] Transcribing chunks with corrected timestamps
+  transcribing chunk 000 (offset 0.0s)...
+  transcribing chunk 001 (offset 9.0s)...
+  transcribing chunk 002 (offset 18.0s)...
+  combined 4 segment(s) across 3 chunk(s)
+
+[Step 8] Exporting transcripts
+  wrote output/meeting_transcript.txt
+  wrote output/meeting_transcript.srt
+  wrote output/meeting_transcript.json
+
+Done. See the output/ folder for all results.

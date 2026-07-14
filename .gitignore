@@ -1,0 +1,20 @@
+# Secrets - never commit the API key
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Audio inputs can be large / private - keep them local.
+# (The folder itself is kept via audio/.gitkeep.)
+audio/*
+!audio/.gitkeep
+
+# Generated chunk files (regenerated on every run)
+output/chunks/
+
+# OS
+.DS_Store

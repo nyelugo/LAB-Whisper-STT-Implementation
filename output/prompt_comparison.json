@@ -1,0 +1,6 @@
+{
+  "prompt_used": "This is a business meeting. Attendees discuss the Q3 roadmap, KPIs, the Whisper API, OpenAI, Ironhack, and stakeholder alignment. Speakers include Nnaa and Priya.",
+  "unguided_text": "Good morning everyone. Thanks for joining the Q3 Roadmap Sync. Priya. Can you walk us through the KPIs? Sure. Sign ups are up 12% and churn is down. Great. Our next milestone is the Whisper API integration for meeting transcription. Let's align with stakeholders before Friday. Thanks all.",
+  "guided_text": "Good morning everyone. Thanks for joining the Q3 Roadmaps Inc. Priya, can you walk us through the KPIs? Sure. Sign-ups are up 12% and churn is down. Great. Our next milestone is the Whisper API integration for meeting transcription. Let's align with stakeholders before Friday. Thanks all.",
+  "identical": false
+}

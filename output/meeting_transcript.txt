@@ -1,0 +1,4 @@
+[00:00:00] Good morning everyone. Thanks for joining the Q3 Roadmap Sync. Priya, can you walk us
+[00:00:05] through the KPIs? Sure. Sign-ups are up 12%
+[00:00:09] Great! Our next milestone is the Whisper API integration for meeting transcription. Let's align with stakeholders before Friday.
+[00:00:18] Thanks all.

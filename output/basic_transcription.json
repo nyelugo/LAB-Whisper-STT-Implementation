@@ -1,0 +1,232 @@
+{
+  "duration": 18.889999389648438,
+  "language": "english",
+  "text": "Good morning, everyone. Thanks for joining the Q3 Roadmaps Inc. Priya, can you walk us through the KPIs? Sure. Sign-ups are up 12% and churn is down. Great. Our next milestone is the Whisper API integration for meeting transcription. Let's align with stakeholders before Friday. Thanks all.",
+  "segments": [
+    {
+      "id": 0,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 1.5199999809265137,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 0.0,
+      "temperature": 0.0,
+      "text": " Good morning, everyone.",
+      "tokens": [
+        50364,
+        2205,
+        2446,
+        11,
+        1518,
+        13,
+        50440
+      ]
+    },
+    {
+      "id": 1,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 3.9200000762939453,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 1.5199999809265137,
+      "temperature": 0.0,
+      "text": " Thanks for joining the Q3 Roadmaps Inc.",
+      "tokens": [
+        50440,
+        2561,
+        337,
+        5549,
+        264,
+        1249,
+        18,
+        11507,
+        76,
+        2382,
+        7779,
+        13,
+        50560
+      ]
+    },
+    {
+      "id": 2,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 6.760000228881836,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 3.9200000762939453,
+      "temperature": 0.0,
+      "text": " Priya, can you walk us through the KPIs?",
+      "tokens": [
+        50560,
+        8087,
+        3016,
+        11,
+        393,
+        291,
+        1792,
+        505,
+        807,
+        264,
+        41371,
+        6802,
+        30,
+        50702
+      ]
+    },
+    {
+      "id": 3,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 7.400000095367432,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 6.760000228881836,
+      "temperature": 0.0,
+      "text": " Sure.",
+      "tokens": [
+        50702,
+        4894,
+        13,
+        50734
+      ]
+    },
+    {
+      "id": 4,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 10.279999732971191,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 7.400000095367432,
+      "temperature": 0.0,
+      "text": " Sign-ups are up 12% and churn is down.",
+      "tokens": [
+        50734,
+        13515,
+        12,
+        7528,
+        366,
+        493,
+        2272,
+        4,
+        293,
+        417,
+        925,
+        307,
+        760,
+        13,
+        50878
+      ]
+    },
+    {
+      "id": 5,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 10.920000076293945,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 10.279999732971191,
+      "temperature": 0.0,
+      "text": " Great.",
+      "tokens": [
+        50878,
+        3769,
+        13,
+        50910
+      ]
+    },
+    {
+      "id": 6,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 13.760000228881836,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 10.920000076293945,
+      "temperature": 0.0,
+      "text": " Our next milestone is the Whisper API integration",
+      "tokens": [
+        50910,
+        2621,
+        958,
+        28048,
+        307,
+        264,
+        41132,
+        610,
+        9362,
+        10980,
+        51052
+      ]
+    },
+    {
+      "id": 7,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 15.359999656677246,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 13.760000228881836,
+      "temperature": 0.0,
+      "text": " for meeting transcription.",
+      "tokens": [
+        51052,
+        337,
+        3440,
+        35288,
+        13,
+        51132
+      ]
+    },
+    {
+      "id": 8,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 18.1200008392334,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 15.359999656677246,
+      "temperature": 0.0,
+      "text": " Let's align with stakeholders before Friday.",
+      "tokens": [
+        51132,
+        961,
+        311,
+        7975,
+        365,
+        17779,
+        949,
+        6984,
+        13,
+        51270
+      ]
+    },
+    {
+      "id": 9,
+      "avg_logprob": -0.27362197637557983,
+      "compression_ratio": 1.3488372564315796,
+      "end": 20.040000915527344,
+      "no_speech_prob": 0.0452193059027195,
+      "seek": 0,
+      "start": 18.1200008392334,
+      "temperature": 0.0,
+      "text": " Thanks all.",
+      "tokens": [
+        51270,
+        2561,
+        439,
+        13,
+        51366
+      ]
+    }
+  ],
+  "usage": {
+    "seconds": 19.0,
+    "type": "duration"
+  },
+  "words": null,
+  "task": "transcribe"
+}
