@@ -97,19 +97,21 @@ DEFAULT_PROMPT = (
 # --------------------------------------------------------------------------
 
 def get_client() -> OpenAI:
-    """Build an OpenAI client from OPENAI_API_KEY in .env.
+    """Build an OpenAI client from OPENAI_API_KEY in the shared key store.
 
     We fail early and loudly if the key is missing, because every later step
     needs it — better to stop here with a clear message than 3 API calls in.
     """
-    # override=True so the .env file WINS over any stale OPENAI_API_KEY already
-    # exported in your shell. Without it, an old shell value silently beats the
-    # file and you get baffling 401s while staring at a correct-looking .env.
+    # Shared Ironhack key store first — one file for every lab, kept outside any
+    # repo so it cannot be committed. A per-lab .env is an optional override and
+    # is not expected to exist; override=True on it so that if one DOES exist it
+    # wins over a stale OPENAI_API_KEY already exported in the shell.
+    load_dotenv(Path.home() / ".config/ironhack/.env.local")
     load_dotenv(ROOT / ".env", override=True)
     key = os.getenv("OPENAI_API_KEY")
     if not key or key.startswith("sk-your-key"):
         print("ERROR: no usable OPENAI_API_KEY found.")
-        print("Fix it:  cp .env.example .env   then paste your real key into .env")
+        print("Fix it:  add OPENAI_API_KEY to ~/.config/ironhack/.env.local")
         sys.exit(1)
     return OpenAI(api_key=key)
 
